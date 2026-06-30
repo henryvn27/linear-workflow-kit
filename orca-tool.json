@@ -1,0 +1,24 @@
+{
+  "id": "linear-workflow-kit",
+  "name": "Linear Workflow Kit",
+  "repo": "https://github.com/henryvn27/linear-workflow-kit",
+  "description": "Linear setup, triage, planning, execution, QA, release, and comment artifact workflows for teams that still use Linear.",
+  "category": "work-management",
+  "install": {
+    "git": "git clone https://github.com/henryvn27/linear-workflow-kit.git"
+  },
+  "verify": "ruby scripts/verify.rb",
+  "dependencies": [],
+  "conflicts": [],
+  "provides": [
+    "linear-core",
+    "linear-setup",
+    "linear-triage",
+    "linear-planner",
+    "linear-executor",
+    "linear-qa",
+    "linear-release"
+  ],
+  "license": "MIT",
+  "source": "Extracted from the manager repo skills into a standalone tool repo."
+}
